@@ -1,0 +1,19 @@
+{
+  "name": "your-pets-clinic-hubspot-theme",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "upload": "hs cms upload --account=hb_cms_acc solina-pets-clinic-theme solina-pets-clinic-theme",
+    "watch": "hs cms watch --account=hb_cms_acc --initial-upload solina-pets-clinic-theme solina-pets-clinic-theme",
+    "preview": "hs cms theme preview solina-pets-clinic-theme solina-pets-clinic-theme"
+  }
+
+}
